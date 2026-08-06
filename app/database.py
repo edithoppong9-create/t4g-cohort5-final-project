@@ -2,6 +2,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 from sqlalchemy.engine import URL
 
+
 from app.config import (
     DB_TYPE,
     DB_USER,
@@ -42,3 +43,5 @@ def get_db():
         yield db
     finally:
         db.close()
+
+

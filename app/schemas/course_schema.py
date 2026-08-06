@@ -1,5 +1,5 @@
-from pydantic import BaseModel, EmailStr
-from typing import Optional
+from pydantic import BaseModel
+
 
 class CourseBase(BaseModel):
     course_name: str
@@ -8,6 +8,11 @@ class CourseBase(BaseModel):
 
 class CourseCreate(CourseBase):
     pass
+
+
+class CourseUpdate(BaseModel):
+    course_name: str | None = None
+    course_code: str | None = None
 
 
 class CourseResponse(CourseBase):
